@@ -1,0 +1,144 @@
+@import "tailwindcss";
+
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-family: "Outfit", sans-serif;
+  font-weight: 400;
+
+  color-scheme: light dark;
+  color: rgba(255, 255, 255, 0.87);
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+#full {
+  padding: 80px;
+  width: 1842px;
+}
+#options {
+  color: gray;
+}
+#button {
+  background-color: rgb(18, 134, 96);
+  padding: 10px;
+  float: right;
+  margin-top: -40px;
+  cursor: pointer;
+}
+#xlx{
+  background-color: rgb(18, 134, 96);
+  padding: 5px 20px;
+  float: right;
+  margin-top: -35px;
+  cursor: pointer;
+  margin-right: 30px;
+  border-radius: 50px;
+}
+
+#predict {
+  background-color: rgb(18, 134, 96);
+}
+body {
+  margin: 0;
+  display: flex;
+  place-items: center;
+  width: 100%;
+  min-height: 100%;
+  position: relative;
+}
+#card{
+  width: 300px;
+}
+#container {
+  display: flex;
+  flex-direction: row;
+}
+
+@media (max-width:1450px ) {
+  #full {
+    width: 1800px;
+  }
+} 
+@media (max-width:1400px ) {
+  #full {
+    width: 1750px;
+  }
+} 
+@media (max-width:1350px ) {
+  #full {
+    width: 1700px;
+  }
+} 
+@media (max-width:1300px ) {
+  #full {
+    width: 1650px;
+  }
+} 
+@media (max-width:1250px ) {
+  #full {
+    width: 1600px;
+  }
+} 
+@media (max-width:1200px ) {
+  #full {
+    width: 1550px;
+  }
+} 
+@media (max-width:1150px ) {
+  #full {
+    width: 1500px;
+  }
+} 
+@media (max-width:1100px ) {
+  #full {
+    width: 1450px;
+  }
+} 
+@media (max-width:1050px ) {
+  #full {
+    width: 1400px;
+  }
+} 
+@media (max-width:1000px ) {
+  #full {
+    width: 1350px;
+  }
+} 
+@media (max-width:950px ) {
+  #full {
+    width: 1300px;
+  }
+} 
+@media (max-width:900px ) {
+  #full {
+    width: 1250px;
+  }
+} 
+@media (max-width:850px ) {
+  #full {
+    width: 1200px;
+  }
+} 
+@media (max-width:800px ) {
+  #full {
+    width: 1150px;
+  }
+} 
+@media (max-width:750px ) {
+  #full {
+    width: 1100px;
+  }
+} 
+@media (max-width:700px ) {
+  #full {
+    width: 1050px;
+  }
+} 
+@media (max-width:650px ) {
+  #full {
+    width: 1000px;
+  }
+} 
